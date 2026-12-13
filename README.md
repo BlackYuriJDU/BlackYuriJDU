@@ -1,8 +1,42 @@
 # Hey, I'm Arthur 👋
 
-I'm a **Software & AI Engineering student** from Brazil, focused on building intelligent systems, developer tools, and automation infrastructure.
+Developer and independent researcher from Brazil, studying software and AI engineering. I build intelligent systems, developer tools and automation, and I do open, reproducible reanalysis of public biomedical data.
+
+Founder of **ZapMenu** · Open-source contributor · [ORCID 0009-0002-6850-5120](https://orcid.org/0009-0002-6850-5120)
 
 I like to understand systems deeply, structure complex problems, and turn ideas into working software.
+
+### Research
+
+#### 🧬 [dcj-study](https://github.com/BlackYuriJDU/dcj-study)
+
+Independent, reproducible reanalysis of public data on sporadic Creutzfeldt–Jakob disease (GWAS GCST90001389, GSE160208, GSE140069): code, reports and preprint.
+
+- Preprint v0.5 (not peer-reviewed): [10.5281/zenodo.25161606](https://doi.org/10.5281/zenodo.25161606)
+- Software: [10.5281/zenodo.22164909](https://doi.org/10.5281/zenodo.22164909)
+
+**Stack:** Python · Statistics · Genetics · Reproducible research
+
+### Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [rag-zero](https://github.com/BlackYuriJDU/rag-zero) | Grounded question answering over Brazilian public procurement (PNCP), with real evals | Python · RAG · Evals |
+| [panda-harness](https://github.com/BlackYuriJDU/panda-harness) | Agent harness built from scratch | Python · Rust |
+| [DSH Claude](https://github.com/BlackYuriJDU/dsh-claude) | Open agent harness (DeepSeek Harness fork) with a Claude-inspired UI; bring your own models | TypeScript · React · MCP |
+| [cowork-schema](https://github.com/BlackYuriJDU/cowork-schema) | Open standard for adding a Cowork mode (an agent with a live browser view) to any AI app | Spec · Agents |
+| [Órbita](https://github.com/BlackYuriJDU/orbita) | Learning routine that adapts the path, not the goal. MVP for Maratona Dev Impacto (CESAR School) | JavaScript |
+| [Framework FCC](https://github.com/BlackYuriJDU/framework-fcc) | Agent orchestration for engineering, growth and design workflows | JavaScript · Claude Code |
+
+### Open source
+
+60+ merged pull requests in projects such as [xDSL](https://github.com/xdslproject/xdsl), [Pyrite](https://github.com/pyrite-wiki/pyrite), [AWS Visual Asset Management System](https://github.com/awslabs/visual-asset-management-system), [CNCF curriculum](https://github.com/cncf/curriculum), [SciPy](https://github.com/scipy/scipy), [Pylint](https://github.com/pylint-dev/pylint), [NVIDIA cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse), [Compiler Explorer](https://github.com/compiler-explorer/compiler-explorer), [Docling](https://github.com/docling-project/docling) and [LinkML](https://github.com/linkml/linkml). [See all merged PRs](https://github.com/search?q=author%3ABlackYuriJDU+is%3Apr+is%3Amerged&type=pullrequests).
+
+### Knowledge
+
+- **Strong:** Python, JavaScript, TypeScript, Node.js, Git/GitHub, Linux/WSL, APIs, LLM and AI tools
+- **Working:** React, SQL/PostgreSQL, Supabase, CI/CD, GitHub Actions, statistics and data analysis, MCP, agent architecture
+- **Familiar:** Docker, advanced DevOps, advanced ML, cloud infrastructure, advanced algorithms and data structures
 
 ### Certificates
 
@@ -10,37 +44,10 @@ I like to understand systems deeply, structure complex problems, and turn ideas 
 - [Claude Code in Action (Anthropic)](https://academy.claude.com/verify/83e3ade4434d3099c9ef32bfb5a1d98d)
 - [Building With Claude API (Anthropic)](https://academy.claude.com/verify/d4439fecd1cd62c90e21058ffc431c66)
 - [Logic of Math and Programming (Cesar School)](https://drive.google.com/file/d/1fa56vQb_l_-sAb6uOiDdnNLkbberEdBp/view?usp=sharing)
-- [JavaScript 02 (Cesar School)](https://mail-attachment.googleusercontent.com/attachment/u/1/?ui=2&ik=d93ef58972&attid=0.1&permmsgid=msg-f:1877143006128941422&th=1a0cf39e58eca96e&view=att&zw&disp=inline&saddbat=ANGjdJ_Rx7gnONcuF2Kyoyg_szQpb4r6KDyFJxYIpSdZsmYtpIb_sQOYaUKC05vSjICh2QTEr3vmqhp8_w08YxBGzqBWY9gFN7HAE8qPAZ-8ns6Dsb5LHbBQMks4I18YCd3v4AuIp2Wec3wSeP2axmC73-SceORpxyZbQyzaK6aJjLevBqeAGj8ixjJSwpBp8P3Re866uIskUrcnx-divT8EEKNbRAP4TEJ6CLiBhj0GebRd4mknb2CnHHP8BR45NDQ6Z4JQygncE3h2OAoXJmu95Ozw3sW4eq1V9LcoJYmW82ii_eGcffNo8gpPNG1Z4_hnLz3ZxuuClG7obC4BXxRuzS2GPFqbznU8vJKLtMJwGOwrhErFAWa3UqKum3oiBSiwhETNlT8pfEKoKbuamRsjeC7rvEAuDNAgD-G9hYghccsySt-Ecpn0wbYDDHPJOTBFDrYVmkFEY1RNzpJgkz8Z1xHi46OdfnFXBFndkAP2nRPAzTPlnO3yrxjvSdjZuPqXPvkezGzZesC6OTGiMkcP7fGpPsAHWkczH9izZuCknD46ulcjRXdwtlQKtvIHsHTDps3m97rBKB-MIbFxsO993N_Da3OCv9CQEdkLhSrpFnVC2yI5KKvf01tT9q3UKt2eTPyj-FySMlgtOrTk-D27ZAT9GokRmHWidzsqhhukf2xHrqcP22qsxQ9jnjnFwGUT2ZnpbbuBZQHOju347gvVEGFY1VLHp0uG4xzKgvs2cCC60rbNujZ4cpgtSj8VXbqKYBwp7EaSOwMHZ4Ew0viGj8HbY3teWT474JZMlnLAYHXufukB4C3YZ2gNoqOfAKsSRi36EebBSIzm6-5lUzz4cmpDBgk4_4KTK_XLNTFwYn0CdsFtMRfMQpUMkjmoX5Sqb1UiJSkxJgHCF5dpobdlaGu_gh4fGYbY-WwzsatzRno4u9MNT-sHlaPGtLHPbZv3YdHpC4sdT12YxxthHRH8lA6U5d-JTeYz6BK8NrCnU6NAryDk2lBMQUXYREb_kWJTZCzGIB9fg4T_nfU1MAwIj-p0KOSuYjSa1ktbRW6jfwJwO3KShDnwfSmFH1S4En3bX5WjwICFiHoFL9vEjQnX185O9K7lsd2ULGqITjZ7bgTOh5afbH-1Yaf4I5Y)
-  
-### Knowledge
-- **Strong**: Python,Javascript,TypeScript,Node.js,Git/Github,Linux/WSL,APIs,LLM/AI Tools and management
-- **Mid/Working**: React,SQL/PostgreSQL,Supabase,CI/CD,Github Actions,statistics/data analysis,MCP,agent architecture
-- **Familiarity**: Docker,Advanced DevOps,advanced ML,advanced cloud infrastructure,advanced algorithms/data structures.
-  
-### Featured Projects
+- JavaScript 02 (Cesar School)
 
-#### 🧠 [DSH Claude](https://github.com/BlackYuriJDU/dsh-claude)
+### Current focus
 
-A fork of DeepSeek Harness with a Claude-inspired developer experience, plugin architecture, keyless web search and isolated local environments.
+**Machine learning · LLMs · AI agents · Software architecture · Algorithms and data structures · Systems engineering**
 
-**Stack:** TypeScript · Node.js · React · MCP · CLI · Plugins
-
-#### 🧬 [DCJ — Lito](https://github.com/BlackYuriJDU/dcj-lito)
-
-A research-oriented project for reproducible statistical analysis of public biomedical datasets, including differential analysis, covariate adjustment and multiple-testing correction.
-
-**Stack:** Python · Statistics · Data Analysis · Reproducible Research
-
-#### ⚡ [Framework FCC](https://github.com/BlackYuriJDU/framework-fcc)
-
-An agent orchestration framework for coordinating engineering, growth and design workflows through specialized AI agents.
-
-**Stack:** JavaScript · Claude Code · Agent Orchestration · Automation · JSON-based Configuration
-
-### Current Focus
-
-I'm currently going deeper into:
-
-**Machine Learning · LLMs · AI Agents · Software Architecture · Algorithms & Data Structures · Systems Engineering**
-
-I'm especially interested in the gap between **AI prototypes and production-grade systems** — reliability, evaluation, security, latency, cost and developer experience.
+I'm especially interested in the gap between **AI prototypes and production-grade systems**: reliability, evaluation, security, latency, cost and developer experience.
